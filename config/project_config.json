@@ -1,0 +1,11 @@
+{
+  "project_name": "Customer Lifecycle Marketing Automation & Analytics",
+  "as_of_date": "2026-12-17",
+  "random_seed": 20261217,
+  "synthetic_data": true,
+  "currency": "EUR",
+  "recency_days_for_winback": 90,
+  "recent_signup_days_for_welcome": 14,
+  "recent_purchase_days_for_post_purchase": 30,
+  "data_note": "All people, emails, orders, campaign events and results are fictional synthetic data."
+}

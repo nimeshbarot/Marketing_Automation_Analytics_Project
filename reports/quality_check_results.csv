@@ -1,0 +1,17 @@
+check_name,passed,severity,detail
+Unique customer IDs,True,HIGH,Customer primary key must be unique.
+Unique synthetic emails,True,HIGH,Email identifiers must be unique.
+No null customer keys,True,HIGH,Customer key is mandatory.
+Order foreign keys,True,HIGH,Every order must map to a known customer.
+Cart foreign keys,True,HIGH,Every cart event must map to a known customer.
+Campaign event foreign keys,True,HIGH,Every campaign event must map to a known customer.
+Channel-specific consent on simulated sends,True,HIGH,Every simulated send must have the relevant channel permission.
+No queued action without consent,True,HIGH,Only consent-eligible candidates can be queued.
+No blocked action marked as sent,True,HIGH,Blocked candidates must never be marked as sent.
+All actions are simulation only,True,HIGH,No real messages are sent by this repository.
+Order values non-negative,True,HIGH,Order values must be non-negative.
+Campaign revenue non-negative,True,HIGH,Attributed revenue must be non-negative.
+Clicks require opens,True,HIGH,A click must be preceded by an open in this simplified event model.
+Conversions require clicks,True,HIGH,A conversion must follow a click in this simplified event model.
+Segment output covers all customers,True,HIGH,One segment record per customer.
+No future campaign events,True,HIGH,Event dates must not exceed the project as-of date.

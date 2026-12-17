@@ -1,0 +1,4 @@
+campaign,channel,variant,url
+welcome_series,email,A,https://shop.example.test/welcome?utm_source=lifecycle&utm_medium=email&utm_campaign=welcome_series&utm_content=A
+cart_recovery,sms,B,https://shop.example.test/cart?utm_source=lifecycle&utm_medium=sms&utm_campaign=cart_recovery&utm_content=B
+vip_reorder,push,A,https://shop.example.test/vip?utm_source=lifecycle&utm_medium=push&utm_campaign=vip_reorder&utm_content=A

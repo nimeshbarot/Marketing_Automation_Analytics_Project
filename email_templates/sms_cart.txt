@@ -1,0 +1,1 @@
+EXAMPLE STORE: Your basket is saved. Review it here: {{ short_url }}. Reply STOP to opt out. [SYNTHETIC TEMPLATE ONLY — do not send]

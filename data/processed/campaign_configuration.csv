@@ -1,0 +1,7 @@
+campaign_id,campaign_name,journey_type,channel,trigger_event,example_delay,content_asset,required_permission
+WELCOME_01,Welcome Series,welcome,email,signup,Immediately,welcome.html,email_consent
+CART_01,Cart Recovery,cart_abandonment,email,cart_abandoned,2 hours,cart_recovery.html,email_consent
+CART_02,Cart Recovery,cart_abandonment,sms,cart_abandoned,4 hours,sms_cart.txt,sms_consent
+POST_01,Post-Purchase Care,post_purchase,email,order_completed,1 day,post_purchase.html,email_consent
+WINBACK_01,Winback 90D,winback,email,inactive_90d,90 days,winback.html,email_consent
+VIP_01,VIP Reorder,vip_reorder,push,vip_segment,30 days,push_vip.txt,push_consent

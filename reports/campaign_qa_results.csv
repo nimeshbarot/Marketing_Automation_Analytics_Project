@@ -1,0 +1,46 @@
+check,passed,detail
+ab_variant_a.html: complete responsive HTML,True,"Must be a complete document with mobile viewport, responsive CSS and email-safe table layout."
+ab_variant_a.html: valid unsubscribe placeholder,True,An unsubscribe destination placeholder must be present.
+ab_variant_a.html: tracked CTA link,True,At least one anchor must contain UTM tracking parameters.
+ab_variant_a.html: balanced template placeholders,True,Opening and closing template braces must balance.
+ab_variant_a.html: no JavaScript,True,Email templates must not depend on JavaScript.
+ab_variant_a.html: image alt text,True,Every image must have alternative text.
+ab_variant_a.html: links use placeholders or HTTPS,True,Links should use HTTPS or a template placeholder.
+ab_variant_b.html: complete responsive HTML,True,"Must be a complete document with mobile viewport, responsive CSS and email-safe table layout."
+ab_variant_b.html: valid unsubscribe placeholder,True,An unsubscribe destination placeholder must be present.
+ab_variant_b.html: tracked CTA link,True,At least one anchor must contain UTM tracking parameters.
+ab_variant_b.html: balanced template placeholders,True,Opening and closing template braces must balance.
+ab_variant_b.html: no JavaScript,True,Email templates must not depend on JavaScript.
+ab_variant_b.html: image alt text,True,Every image must have alternative text.
+ab_variant_b.html: links use placeholders or HTTPS,True,Links should use HTTPS or a template placeholder.
+cart_recovery.html: complete responsive HTML,True,"Must be a complete document with mobile viewport, responsive CSS and email-safe table layout."
+cart_recovery.html: valid unsubscribe placeholder,True,An unsubscribe destination placeholder must be present.
+cart_recovery.html: tracked CTA link,True,At least one anchor must contain UTM tracking parameters.
+cart_recovery.html: balanced template placeholders,True,Opening and closing template braces must balance.
+cart_recovery.html: no JavaScript,True,Email templates must not depend on JavaScript.
+cart_recovery.html: image alt text,True,Every image must have alternative text.
+cart_recovery.html: links use placeholders or HTTPS,True,Links should use HTTPS or a template placeholder.
+post_purchase.html: complete responsive HTML,True,"Must be a complete document with mobile viewport, responsive CSS and email-safe table layout."
+post_purchase.html: valid unsubscribe placeholder,True,An unsubscribe destination placeholder must be present.
+post_purchase.html: tracked CTA link,True,At least one anchor must contain UTM tracking parameters.
+post_purchase.html: balanced template placeholders,True,Opening and closing template braces must balance.
+post_purchase.html: no JavaScript,True,Email templates must not depend on JavaScript.
+post_purchase.html: image alt text,True,Every image must have alternative text.
+post_purchase.html: links use placeholders or HTTPS,True,Links should use HTTPS or a template placeholder.
+welcome.html: complete responsive HTML,True,"Must be a complete document with mobile viewport, responsive CSS and email-safe table layout."
+welcome.html: valid unsubscribe placeholder,True,An unsubscribe destination placeholder must be present.
+welcome.html: tracked CTA link,True,At least one anchor must contain UTM tracking parameters.
+welcome.html: balanced template placeholders,True,Opening and closing template braces must balance.
+welcome.html: no JavaScript,True,Email templates must not depend on JavaScript.
+welcome.html: image alt text,True,Every image must have alternative text.
+welcome.html: links use placeholders or HTTPS,True,Links should use HTTPS or a template placeholder.
+winback.html: complete responsive HTML,True,"Must be a complete document with mobile viewport, responsive CSS and email-safe table layout."
+winback.html: valid unsubscribe placeholder,True,An unsubscribe destination placeholder must be present.
+winback.html: tracked CTA link,True,At least one anchor must contain UTM tracking parameters.
+winback.html: balanced template placeholders,True,Opening and closing template braces must balance.
+winback.html: no JavaScript,True,Email templates must not depend on JavaScript.
+winback.html: image alt text,True,Every image must have alternative text.
+winback.html: links use placeholders or HTTPS,True,Links should use HTTPS or a template placeholder.
+Tracking: source parameter,True,Every generated URL includes utm_source.
+Tracking: medium parameter,True,Every generated URL includes utm_medium.
+Tracking: campaign parameter,True,Every generated URL includes utm_campaign.

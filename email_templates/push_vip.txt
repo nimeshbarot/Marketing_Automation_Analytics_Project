@@ -1,0 +1,4 @@
+Title: A thank-you for our VIP customers
+Body: {{ first_name }}, discover your next favourite.
+Deep link: {{ deep_link }}
+[SIMULATED PUSH COPY ONLY — requires push permission and a valid device token]
